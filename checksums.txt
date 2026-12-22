@@ -1,1 +1,2 @@
-Unravel Trigger 1.0 = d4f890004c49db5509d47bac59f6b19a4525df03f400f2ed22366df0a23c8a84
+Unravel Trigger 1.1 = 4da1ed447b31f3a051d01c6d11dfbc6b2eabaa580184ec597d876b98e1a3e213
+Unravel Trigger + Prelude to War 1.1 = a0ef7278dc44a2659daf4a7b1d3e589ad1d998ae922e054a64a3f5311e884d01
